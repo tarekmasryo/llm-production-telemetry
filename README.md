@@ -93,7 +93,7 @@ The repo includes synthetic sample telemetry under `data/sample/` for local smok
 The notebook searches for data in this order:
 
 ```text
-$LLMOPS_DATA_DIR → ./ → ./data → /mnt/data → /kaggle/input
+$LLMOPS_DATA_DIR → ./ → ./data → /kaggle/input
 ```
 
 ### Option B — Local notebook
